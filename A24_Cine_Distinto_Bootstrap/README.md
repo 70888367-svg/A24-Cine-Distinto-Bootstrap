@@ -23,3 +23,9 @@ En Netlify, importar el repositorio GitHub, dejar Build command vacío y Publish
 
 ## Importante
 Es una propuesta académica no oficial. Las imágenes externas se cargan desde Unsplash. El formulario es demostrativo y no envía datos a un servidor.
+
+## Plugins interactivos
+
+- bxSlider: permite mostrar un carrusel de contenido.
+- SweetAlert2: muestra alertas interactivas en el formulario.
+- jQuery UI Tabs: organiza las noticias en pesta�as interactivas.
