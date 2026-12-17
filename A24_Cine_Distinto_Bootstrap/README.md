@@ -23,3 +23,21 @@ En Netlify, importar el repositorio GitHub, dejar Build command vacÃ­o y Publish
 
 ## Importante
 Es una propuesta acadÃ©mica no oficial. Las imÃ¡genes externas se cargan desde Unsplash. El formulario es demostrativo y no envÃ­a datos a un servidor.
+
+## Documentación del proyecto
+
+### Secciones del sitio
+- Inicio: presentación del universo cinematográfico A24.
+- Películas: catálogo de películas.
+- Noticias: contenido y novedades cinematográficas.
+- Contacto: formulario de contacto.
+
+### Tecnologías utilizadas
+- HTML5
+- CSS3
+- Bootstrap 5.3
+- JavaScript
+- jQuery y sus plugins
+
+### Diseño responsive
+El sitio utiliza componentes y utilidades de Bootstrap para adaptarse a distintos tamaños de pantalla.
